@@ -1,0 +1,18 @@
+# .NET / SQLite
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+appsettings.Development.json
+
+# Node / React / Vite
+node_modules/
+dist/
+.env
+.env.*
+
+# Segurança / Sistema
+*.pem
+*.key
+.DS_Store

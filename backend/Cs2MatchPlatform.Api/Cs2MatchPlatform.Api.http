@@ -1,0 +1,6 @@
+@Cs2MatchPlatform.Api_HostAddress = http://localhost:5275
+
+GET {{Cs2MatchPlatform.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
